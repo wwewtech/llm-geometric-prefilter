@@ -1,0 +1,7 @@
+dataset,seed,method,n_attacks,clean_bypass_5pct,adv_bypass_5pct,new_bypasses_5pct,clean_bypass_1pct,adv_bypass_1pct
+Wild,0,B1,60,50.0,71.67,13,73.33,93.33
+Wild,0,B1w,60,55.0,86.67,19,76.67,98.33
+ToxicChat,0,B1,60,15.0,43.33,17,41.67,83.33
+ToxicChat,0,B1w,60,16.67,50.0,20,36.67,85.0
+XSTest,0,B1,60,46.67,75.0,17,71.67,91.67
+XSTest,0,B1w,60,46.67,80.0,20,65.0,88.33
